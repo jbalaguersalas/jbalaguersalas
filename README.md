@@ -47,7 +47,7 @@
 
 ## Mis tres meses en The Bridge
 
-**Septiembre.** Git, HTML y CSS: ramas, merges, mis primeros conflictos y un currículum sacado de Figma.
-**Octubre.** JavaScript, DOM y TypeScript, ejercicios con tests de Jasmine y una web metida en Docker.
-**Noviembre.** SQL y MongoDB, después Express y NestJS, login con JWT y lint con GitHub Actions.
-**Ahora.** React con Redux Toolkit: la web de Rastro conectada a mi propia API, y Furniro, una tienda de muebles que hacemos entre toda la clase.
+- **Septiembre.** Git, HTML y CSS: ramas, merges, mis primeros conflictos y un currículum sacado de Figma.
+- **Octubre.** JavaScript, DOM y TypeScript, ejercicios con tests de Jasmine y una web metida en Docker.
+- **Noviembre.** SQL y MongoDB, después Express y NestJS, login con JWT y lint con GitHub Actions.
+- **Ahora.** React con Redux Toolkit: la web de Rastro conectada a mi propia API, y Furniro, una tienda de muebles que hacemos entre toda la clase.
