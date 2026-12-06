@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Desarrollador Full Stack junior en Valencia. Busco mi primer empleo, presencial.</b><br>
-  Hago webs con React y APIs con Node, NestJS y PostgreSQL. Me formo en el bootcamp de The Bridge.
+  Hago webs con React y APIs con Node, NestJS y PostgreSQL. Termino el bootcamp de The Bridge el 17 de diciembre de 2026 y puedo empezar desde el día 18.
 </p>
 
 <p align="center">
