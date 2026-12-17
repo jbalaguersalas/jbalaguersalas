@@ -16,12 +16,21 @@
 
 <br>
 
+## Proyecto personal
+
+**[PaySecure](https://github.com/jbalaguersalas/PaySecure)**: una extensión para Chrome, Edge y Firefox que bloquea los rastreadores de las tiendas online sin romper los pagos. Deja pasar las pasarelas, los bancos y los inicios de sesión.
+
+La hice solo, de la idea a la publicación. Un script de Node convierte la lista EasyPrivacy en reglas de Manifest V3, y cada pull request pasa lint, tests y una auditoría de dependencias.
+
+JavaScript · Manifest V3 · Node.js · [Ver la demo en mi web](https://jbalaguersalas.github.io/#paysecure)
+
+<br>
+
 ## Proyectos destacados
 
 | Proyecto | Qué es | Con qué | Probarlo |
 | :-- | :-- | :-- | :-- |
 | [Furniro](https://github.com/migueldonaire/furniro-bootcamp-fullstack) | Tienda de muebles con backoffice que hacemos entre toda la clase, con tareas en Jira, pull requests revisados, SonarQube y despliegue automático. Yo hice el carrito: añadir con control de stock, cambiar cantidades, quitar productos y el resumen con IVA y envío, con sus tests | React, Redux Toolkit, NestJS, Vitest | [Mis pull requests](https://github.com/migueldonaire/furniro-bootcamp-fullstack/pulls?q=is%3Apr+author%3Ajbalaguersalas) |
-| [PaySecure](https://github.com/jbalaguersalas/PaySecure) | Mi proyecto personal: una extensión para Chrome, Edge y Firefox que bloquea los rastreadores de las tiendas online y deja pasar las pasarelas de pago, los bancos y los inicios de sesión. Lleva tests y auditoría de dependencias en cada pull request | JavaScript, Manifest V3, Node.js | [Demo en mi web](https://jbalaguersalas.github.io/#paysecure) |
 | [Rastro (web)](https://github.com/jbalaguersalas/Rastro-con-React) | Web de compraventa de segunda mano: listado con filtros, ficha del anuncio y formulario para publicar. Conectada a mi API | React, TypeScript, Redux Toolkit | [Demo](https://rastro-jbalaguer.netlify.app) |
 | [API Rastro](https://github.com/jbalaguersalas/api-rastro) | La API de la web de Rastro: anuncios y ofertas, cada parte en su rama con pull requests | Express, TypeScript, MongoDB | [Datos](https://api-rastro-lo94.onrender.com/api/listings) |
 | [API gimnasio FitVal](https://github.com/jbalaguersalas/api-gimnasio-fitval) | API de un gimnasio: planes, horario de clases y login con JWT, con permisos por rol, tests e2e y lint en cada pull request. Tiene su web en React ([fitval-web](https://github.com/jbalaguersalas/fitval-web)) con panel del staff | NestJS, PostgreSQL, JWT, React | [Web](https://fitval-jbalaguer.netlify.app) · [Swagger](https://api-gimnasio-fitval.onrender.com/docs) |
