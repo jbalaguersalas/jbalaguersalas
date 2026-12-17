@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Desarrollador Full Stack junior en Valencia. Busco mi primer empleo, presencial.</b><br>
-  Hago webs con React y APIs con Node, NestJS y PostgreSQL. Termino el bootcamp de The Bridge el 17 de diciembre de 2026 y puedo empezar desde el día 18.
+  Hago webs con React y APIs con Node, NestJS y PostgreSQL. Terminé el bootcamp de The Bridge el 17 de diciembre de 2026 y puedo empezar ya.
 </p>
 
 <p align="center">
@@ -21,10 +21,10 @@
 | Proyecto | Qué es | Con qué | Probarlo |
 | :-- | :-- | :-- | :-- |
 | [Furniro](https://github.com/migueldonaire/furniro-bootcamp-fullstack) | Tienda de muebles con backoffice que hacemos entre toda la clase, con tareas en Jira, pull requests revisados, SonarQube y despliegue automático. Yo hice el carrito: añadir con control de stock, cambiar cantidades, quitar productos y el resumen con IVA y envío, con sus tests | React, Redux Toolkit, NestJS, Vitest | [Mis pull requests](https://github.com/migueldonaire/furniro-bootcamp-fullstack/pulls?q=is%3Apr+author%3Ajbalaguersalas) |
+| [PaySecure](https://github.com/jbalaguersalas/PaySecure) | Mi proyecto personal: una extensión para Chrome, Edge y Firefox que bloquea los rastreadores de las tiendas online y deja pasar las pasarelas de pago, los bancos y los inicios de sesión. Lleva tests y auditoría de dependencias en cada pull request | JavaScript, Manifest V3, Node.js | [Demo en mi web](https://jbalaguersalas.github.io/#paysecure) |
 | [Rastro (web)](https://github.com/jbalaguersalas/Rastro-con-React) | Web de compraventa de segunda mano: listado con filtros, ficha del anuncio y formulario para publicar. Conectada a mi API | React, TypeScript, Redux Toolkit | [Demo](https://rastro-jbalaguer.netlify.app) |
 | [API Rastro](https://github.com/jbalaguersalas/api-rastro) | La API de la web de Rastro: anuncios y ofertas, cada parte en su rama con pull requests | Express, TypeScript, MongoDB | [Datos](https://api-rastro-lo94.onrender.com/api/listings) |
 | [API gimnasio FitVal](https://github.com/jbalaguersalas/api-gimnasio-fitval) | API de un gimnasio: planes, horario de clases y login con JWT, con permisos por rol, tests e2e y lint en cada pull request. Tiene su web en React ([fitval-web](https://github.com/jbalaguersalas/fitval-web)) con panel del staff | NestJS, PostgreSQL, JWT, React | [Web](https://fitval-jbalaguer.netlify.app) · [Swagger](https://api-gimnasio-fitval.onrender.com/docs) |
-| [Libros y pedidos](https://github.com/jbalaguersalas/nestjs-postgresql-supabase-render) | Partí del código de clase y le añadí los pedidos, con transacciones para el stock | NestJS, PostgreSQL, Supabase | |
 
 > Las APIs están en Render: la primera petición puede tardar un minuto si estaban dormidas.
 
@@ -34,6 +34,7 @@
 
 | Práctica | Qué hice | Con qué |
 | :-- | :-- | :-- |
+| [Libros y pedidos](https://github.com/jbalaguersalas/nestjs-postgresql-supabase-render) | Partí del código de clase y le añadí los pedidos, con transacciones para el stock | NestJS, PostgreSQL, Supabase |
 | [API de libros](https://github.com/jbalaguersalas/inyeccion-de-dependencias-clean-architecture) | API REST que guarda los libros en memoria o en MongoDB, con inyección de dependencias | Express, TypeScript, MongoDB |
 | [Consultas en MongoDB](https://github.com/jbalaguersalas/mongodb-rastro) | Consultas y agregaciones en MongoDB | MongoDB |
 | [Modelo SQL del gimnasio](https://github.com/jbalaguersalas/Proyecto-SQL-Gimnasio) | Las tablas de un gimnasio y consultas con JOIN | SQL, PostgreSQL |
