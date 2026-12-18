@@ -18,9 +18,9 @@
 
 ## Proyecto personal
 
-**[PaySecure](https://github.com/jbalaguersalas/PaySecure)**: una extensión para Chrome, Edge y Firefox que bloquea los rastreadores de las tiendas online sin romper los pagos. Deja pasar las pasarelas, los bancos y los inicios de sesión.
+**[PaySecure](https://github.com/jbalaguersalas/PaySecure)**: una extensión para Firefox que bloquea los rastreadores de las tiendas online sin romper los pagos. Deja pasar las pasarelas, los bancos y los inicios de sesión.
 
-La hice solo, de la idea a la publicación. Un script de Node convierte la lista EasyPrivacy en reglas de Manifest V3, y cada pull request pasa lint, tests y una auditoría de dependencias.
+La programé con ayuda de IA: yo ponía las ideas, revisaba el código y decidía los cambios.
 
 JavaScript · Manifest V3 · Node.js · [Ver la demo en mi web](https://jbalaguersalas.github.io/#paysecure)
 
