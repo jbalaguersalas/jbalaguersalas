@@ -1,7 +1,7 @@
 <a href="https://jbalaguersalas.github.io"><img src="banner.svg" width="100%" alt="Shema, desarrollador Full Stack junior"></a>
 
 <p align="center">
-  <b>Desarrollador Full Stack junior en Valencia. Busco mi primer empleo, presencial.</b><br>
+  <b>Desarrollador Full Stack junior en Valencia. Busco mi primer empleo, presencial o híbrido.</b><br>
   Hago webs con React y APIs con Node, NestJS y PostgreSQL. Terminé el bootcamp de The Bridge el 17 de diciembre de 2026 y puedo empezar ya.
 </p>
 
@@ -22,7 +22,7 @@
 
 La programé con ayuda de IA: yo ponía las ideas, revisaba el código y decidía los cambios.
 
-JavaScript · Manifest V3 · Node.js · [Ver la demo en mi web](https://jbalaguersalas.github.io/#paysecure)
+TypeScript · Manifest V3 · Node.js · [Ver la demo en mi web](https://jbalaguersalas.github.io/#paysecure)
 
 <br>
 
@@ -30,7 +30,7 @@ JavaScript · Manifest V3 · Node.js · [Ver la demo en mi web](https://jbalague
 
 | Proyecto | Qué es | Con qué | Probarlo |
 | :-- | :-- | :-- | :-- |
-| [Furniro](https://github.com/migueldonaire/furniro-bootcamp-fullstack) | Tienda de muebles con backoffice que hacemos entre toda la clase, con tareas en Jira, pull requests revisados, SonarQube y despliegue automático. Yo hice el carrito: añadir con control de stock, cambiar cantidades, quitar productos y el resumen con IVA y envío, con sus tests | React, Redux Toolkit, NestJS, Vitest | [Mis pull requests](https://github.com/migueldonaire/furniro-bootcamp-fullstack/pulls?q=is%3Apr+author%3Ajbalaguersalas) |
+| [Furniro](https://github.com/migueldonaire/furniro-bootcamp-fullstack) | Tienda de muebles con backoffice que hicimos entre 14 personas, con tareas en Jira, pull requests revisados, SonarQube y despliegue automático. Yo hice quitar productos del carrito, el resumen con IVA y envío y la validación de la tarjeta, con sus tests. Añadir con control de stock lo hice junto a un compañero | React, Redux Toolkit, NestJS, Vitest | [Mis pull requests](https://github.com/migueldonaire/furniro-bootcamp-fullstack/pulls?q=is%3Apr+author%3Ajbalaguersalas) |
 | [Rastro (web)](https://github.com/jbalaguersalas/Rastro-con-React) | Web de compraventa de segunda mano: listado con filtros, ficha del anuncio y formulario para publicar. Conectada a mi API | React, TypeScript, Redux Toolkit | [Demo](https://rastro-jbalaguer.netlify.app) |
 | [API Rastro](https://github.com/jbalaguersalas/api-rastro) | La API de la web de Rastro: anuncios y ofertas, cada parte en su rama con pull requests | Express, TypeScript, MongoDB | [Datos](https://api-rastro-lo94.onrender.com/api/listings) |
 | [API gimnasio FitVal](https://github.com/jbalaguersalas/api-gimnasio-fitval) | API de un gimnasio: planes, horario de clases y login con JWT, con permisos por rol, tests e2e y lint en cada pull request. Tiene su web en React ([fitval-web](https://github.com/jbalaguersalas/fitval-web)) con panel del staff | NestJS, PostgreSQL, JWT, React | [Web](https://fitval-jbalaguer.netlify.app) · [Swagger](https://api-gimnasio-fitval.onrender.com/docs) |
@@ -68,4 +68,4 @@ También: Vitest y Testing Library, Swagger, SonarQube Cloud y Jira.
 - **Septiembre.** Git, HTML y CSS: ramas, merges, mis primeros conflictos y un currículum sacado de Figma.
 - **Octubre.** JavaScript, DOM y TypeScript, ejercicios con tests de Jasmine y una web metida en Docker.
 - **Noviembre.** SQL y MongoDB, después Express y NestJS, login con JWT y lint con GitHub Actions.
-- **Ahora.** React con Redux Toolkit: la web de Rastro conectada a mi propia API, y Furniro, la tienda que hacemos entre toda la clase, donde llevo el carrito.
+- **Diciembre.** React con Redux Toolkit: la web de Rastro conectada a mi propia API, y Furniro, la tienda en equipo, donde trabajé en el carrito y el pago. Terminé el bootcamp el 17.
